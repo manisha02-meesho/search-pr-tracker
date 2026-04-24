@@ -1,6 +1,6 @@
 # Search PR Tracker Bot
 
-A Slack bot for tracking PRs with GitHub and Google Sheets integration. Automatically assigns reviewers using capacity-based load balancing (SDE1=2, SDE2=3, SDE3=4 concurrent reviews).
+A Slack bot for tracking PRs with GitHub and Google Sheets integration. Automatically assigns reviewers using capacity-based load balancing.
 
 ---
 
