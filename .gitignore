@@ -1,0 +1,29 @@
+# Secrets
+secrets.env
+.env
+google-sheets-cred.json
+*-cred.json
+*.json
+
+# State files
+pr_comment_state.json
+pr_check_state.json
+
+# Reference code from ranking team (separate git repo)
+pr-tracker/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
